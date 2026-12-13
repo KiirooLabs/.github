@@ -16,15 +16,23 @@ KiirooLabs does not represent an official Kiiroo development, customer support, 
 
 [![Tri_Player](https://img.shields.io/badge/Project-Tri_Player-blue)](https://github.com/KiirooLabs/Tri_Player)
 
-A Windows desktop media player combining funscript playback, VR integration, browser functionality, and Bluetooth device control.
+A Windows desktop media player combining funscript playback, VR integration, browser functionality, manga depth processing, and Bluetooth device control.
 
 **Features include:**
-- Funscript-driven video playback.
-- OpenXR and SteamVR headset integration.
-- Embedded browser functionality.
-- Bluetooth LE integration for Keon 2, PowerBlow R1, and PowerShot.
-- Local Buttplug protocol support and live input.
-- Video analysis and interactive playback features.
+
+- **Funscript Playback:** Script-driven video playback with interactive device synchronization.
+- **VR Integration:** OpenXR and SteamVR headset output, including compatibility with interactive VR website elements.
+- **Embedded Browser:** Chrome-based browser functionality with VR interaction support.
+- **Bluetooth LE:** Hardware integration for Keon 2, PowerBlow R1, and PowerShot devices.
+- **Buttplug Support:** Local Buttplug protocol integration and live position input.
+- **Video Analysis:** Derives PowerShot output from video frames and provides interactive playback features.
+- **Manga 2.5D Reader:** Converts manga pages into approximate 2.5D scenes using the optional local Depth Anything V2 Small model.
+- **See-Through AR:** OpenXR alpha blending and chroma keying on compatible VR runtimes.
+- **Windows Installer:** Dedicated online installer that downloads and verifies application files and required dependencies.
+- **Integrated Updates:** GitHub-based update checking, version detection, and installer-driven application updates.
+- **Application Data Management:** Separates application files from user data to preserve settings, browser profiles, AI installations, and caches across upgrades.
+
+**Windows beta releases are available through the GitHub Releases page.**
 
 [**View Source Code**](https://github.com/KiirooLabs/Tri_Player) · [**Download Releases**](https://github.com/KiirooLabs/Tri_Player/releases) · [**Report Issues**](https://github.com/KiirooLabs/Tri_Player/issues)
 
@@ -34,10 +42,11 @@ We aim to build practical, independently developed tools that expand the possibi
 
 Our priorities are:
 
-- **Open development:** Source code, development progress, and known limitations are documented publicly.
+- **Open Development:** Source code, development progress, and known limitations are documented publicly.
 - **Compatibility:** Supporting integrations across compatible devices and software.
 - **Transparency:** Clearly communicating hardware testing, limitations, and known issues.
-- **Community feedback:** Using real-world testing and user feedback to guide improvements.
+- **Community Feedback:** Using real-world testing and user feedback to guide improvements.
+- **Maintainability:** Building software with documented architecture, reproducible releases, and reliable update mechanisms.
 
 ## Contributing
 
